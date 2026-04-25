@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hajj 2026 — Complete Reference Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Lateef:wght@400;700&family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet">
+<style>
+:root {
+  --white: #FFFFFF;
+  --bg: #F7F9F6;
+  --bg2: #EEF3ED;
+  --sage: #5A7A5E;
+  --sage-mid: #7DA882;
+  --sage-light: #A8C9AB;
+  --sage-pale: #D6E8D8;
+  --sage-faint: #EBF3EC;
+  --gold: #B8913A;
+  --gold-light: #D4AA5A;
+  --gold-pale: #F5ECD8;
+  --charcoal: #1E2820;
+  --ink: #2C3830;
+  --muted: #6B7E6F;
+  --border: #D0DECE;
+  --shadow: rgba(90,122,94,0.10);
+  --radius: 14px;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 17px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* HERO */
+.hero { background: var(--white); border-bottom: 1px solid var(--border); position: relative; overflow: hidden; }
+.hero-top-band { background: var(--sage); height: 5px; }
+.hero-inner {
+  max-width: 860px; margin: 0 auto; padding: 56px 24px 48px;
+  display: flex; flex-direction: column; align-items: center; text-align: center; position: relative;
+}
+.hero-inner::before {
+  content: '';
+  position: absolute; inset: 0;
+  background-image:
+    radial-gradient(circle at 10% 50%, rgba(90,122,94,0.06) 0%, transparent 50%),
+    radial-gradient(circle at 90% 20%, rgba(184,145,58,0.05) 0%, transparent 50%),
+    radial-gradient(circle at 50% 90%, rgba(90,122,94,0.04) 0%, transparent 40%);
+  pointer-events: none;
+}
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--sage-faint); border: 1px solid var(--sage-pale); border-radius: 30px;
+  padding: 6px 16px; font-size: 12px; font-weight: 500; color: var(--sage);
+  letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 24px;
+}
+.arabic-hero { font-family: 'Lateef', serif; font-size: clamp(28px, 5vw, 48px); color: var(--sage); display: block; margin-bottom: 8px; line-height: 1.2; }
+h1 { font-family: 'DM Serif Display', Georgia, serif; font-size: clamp(28px, 5vw, 46px); font-weight: 400; color: var(--charcoal); line-height: 1.15; margin-bottom: 6px; }
+h1 em { font-style: italic; color: var(--sage); }
+.hero-sub { font-size: 14px; font-weight: 500; color: var(--muted); letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 20px; }
+.hero-rule { width: 60px; height: 2px; background: linear-gradient(90deg, var(--sage-light), var(--gold-light)); margin: 0 auto 20px; border-radius: 2px; }
+.hero-desc { max-width: 580px; color: var(--muted); font-size: 16px; font-weight: 300; font-style: italic; line-height: 1.75; }
+
+/* STICKY NAV */
+.nav-wrap { position: sticky; top: 0; z-index: 200; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); box-shadow: 0 2px 12px rgba(90,122,94,0.07); }
+.nav-inner { max-width: 960px; margin: 0 auto; padding: 0 20px; display: flex; align-items: center; gap: 4px; overflow-x: auto; scrollbar-width: none; -ms-overflow-style: none; }
+.nav-inner::-webkit-scrollbar { display: none; }
+.nav-inner a { display: inline-flex; align-items: center; gap: 5px; padding: 14px 14px; font-size: 12.5px; font-weight: 500; color: var(--muted); text-decoration: none; white-space: nowrap; border-bottom: 2px solid transparent; transition: all 0.18s; flex-shrink: 0; }
+.nav-inner a:hover { color: var(--sage); border-bottom-color: var(--sage-light); }
+.nav-inner a.active { color: var(--sage); border-bottom-color: var(--sage); font-weight: 600; }
+
+/* LAYOUT */
+main { max-width: 900px; margin: 0 auto; padding: 0 20px 80px; }
+
+/* SECTION HEADINGS */
+.sec-head { display: flex; align-items: center; gap: 12px; margin: 52px 0 24px; padding-bottom: 14px; border-bottom: 1.5px solid var(--border); }
+.sec-icon { width: 38px; height: 38px; background: var(--sage); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0; }
+.sec-head h2 { font-family: 'DM Serif Display', serif; font-size: clamp(18px, 3vw, 24px); font-weight: 400; color: var(--charcoal); }
+.sec-count { margin-left: auto; font-size: 12px; font-weight: 500; color: var(--muted); background: var(--bg2); border: 1px solid var(--border); border-radius: 20px; padding: 3px 10px; flex-shrink: 0; }
+
+/* INFO CARDS */
+.info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin-bottom: 4px; }
+.info-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; box-shadow: 0 2px 10px var(--shadow); transition: transform 0.2s, box-shadow 0.2s; position: relative; overflow: hidden; }
+.info-card::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--sage), var(--sage-light)); transform: scaleX(0); transform-origin: left; transition: transform 0.25s; }
+.info-card:hover::after { transform: scaleX(1); }
+.info-card:hover { transform: translateY(-2px); box-shadow: 0 6px 20px var(--shadow); }
+.info-card-icon { width: 40px; height: 40px; background: var(--sage-faint); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 20px; margin-bottom: 14px; }
+.info-card h3 { font-family: 'DM Serif Display', serif; font-size: 16px; font-weight: 400; color: var(--charcoal); margin-bottom: 8px; }
+.info-card p { font-size: 14.5px; color: var(--muted); line-height: 1.65; font-weight: 300; }
+
+/* Q&A */
+.qa-list { display: flex; flex-direction: column; gap: 16px; }
+.qa-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; box-shadow: 0 1px 8px var(--shadow); transition: border-color 0.2s, box-shadow 0.2s; }
+.qa-card:hover { border-color: var(--sage-light); box-shadow: 0 4px 18px var(--shadow); }
+.qa-q { padding: 18px 22px; background: var(--sage-faint); border-bottom: 1px solid var(--sage-pale); display: flex; gap: 12px; align-items: flex-start; }
+.q-pill { flex-shrink: 0; margin-top: 2px; background: var(--sage); color: var(--white); font-size: 10px; font-weight: 700; letter-spacing: 0.12em; border-radius: 5px; padding: 3px 8px; }
+.qa-q-body { flex: 1; }
+.qa-q-body p { font-weight: 500; color: var(--charcoal); font-size: 16px; line-height: 1.5; }
+.qa-tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+.tag { font-size: 10.5px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; padding: 2px 9px; border-radius: 20px; }
+.tag-ihram   { background: #FFF4E0; color: #A07020; border: 1px solid #E8D09A; }
+.tag-rituals { background: #E8F3E8; color: #3D7040; border: 1px solid #A8CBAA; }
+.tag-prayer  { background: #E8EEF8; color: #3050A0; border: 1px solid #A0B4D8; }
+.tag-health  { background: #FFF0EC; color: #A04030; border: 1px solid #E0A898; }
+.tag-madinah { background: #F0EAF8; color: #6040A0; border: 1px solid #C0A0D8; }
+.tag-dua     { background: #E8F8F0; color: #207050; border: 1px solid #80C8A8; }
+.tag-year    { background: var(--bg2); color: var(--muted); border: 1px solid var(--border); }
+.qa-a { padding: 18px 22px; display: flex; gap: 12px; align-items: flex-start; }
+.a-pill { flex-shrink: 0; margin-top: 2px; background: var(--gold-pale); color: var(--gold); border: 1px solid #E0C880; font-size: 10px; font-weight: 700; letter-spacing: 0.12em; border-radius: 5px; padding: 3px 8px; }
+.qa-a-body { flex: 1; }
+.qa-a-body p, .qa-a-body li { font-size: 15.5px; color: var(--ink); line-height: 1.75; font-weight: 300; }
+.qa-a-body ol, .qa-a-body ul { margin-left: 20px; margin-top: 8px; }
+.qa-a-body li { margin-bottom: 4px; }
+.qa-a-body strong { font-weight: 500; color: var(--charcoal); }
+.qa-a-body em { color: var(--sage); font-style: italic; }
+.qa-source { margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--border); font-size: 12.5px; color: var(--muted); font-style: italic; display: flex; align-items: flex-start; gap: 6px; }
+.qa-source::before { content: '📖'; font-style: normal; font-size: 11px; flex-shrink: 0; margin-top: 2px; }
+
+/* DUA */
+.dua-intro { background: linear-gradient(135deg, var(--sage-faint), var(--gold-pale)); border: 1px solid var(--sage-pale); border-radius: var(--radius); padding: 20px 24px; margin-bottom: 20px; font-size: 15px; color: var(--muted); font-style: italic; }
+.dua-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; margin-bottom: 24px; }
+.dua-item { background: var(--white); border: 1px solid var(--border); border-left: 3px solid var(--sage); border-radius: 10px; padding: 14px 16px; display: flex; gap: 10px; align-items: flex-start; box-shadow: 0 1px 6px var(--shadow); transition: transform 0.15s; }
+.dua-item:hover { transform: translateX(3px); }
+.dua-num { font-family: 'DM Serif Display', serif; font-size: 18px; color: var(--sage); flex-shrink: 0; line-height: 1; margin-top: 1px; }
+.dua-item p { font-size: 14.5px; color: var(--ink); line-height: 1.5; font-weight: 400; }
+
+/* RESOURCES */
+.resource-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+.resource-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 20px; display: flex; gap: 14px; align-items: flex-start; box-shadow: 0 1px 8px var(--shadow); transition: all 0.18s; }
+.resource-card:hover { border-color: var(--sage-light); box-shadow: 0 4px 18px var(--shadow); transform: translateY(-1px); }
+.resource-card-icon { width: 42px; height: 42px; background: var(--sage-faint); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+.r-label { font-size: 13px; font-weight: 600; color: var(--charcoal); margin-bottom: 3px; }
+.r-desc { font-size: 13px; color: var(--muted); font-weight: 300; line-height: 1.5; }
+
+/* FOOTER */
+footer { background: var(--sage); color: rgba(255,255,255,0.85); text-align: center; padding: 40px 24px; }
+.footer-arabic { font-family: 'Lateef', serif; font-size: 32px; color: rgba(255,255,255,0.9); display: block; margin-bottom: 8px; }
+footer p { font-size: 13.5px; line-height: 1.8; font-weight: 300; }
+footer strong { font-weight: 500; color: var(--white); }
+
+/* REVEAL */
+.reveal { opacity: 0; transform: translateY(16px); transition: opacity 0.45s ease, transform 0.45s ease; }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+/* ADD MORE YEARS BANNER */
+.more-years {
+  margin-top: 32px;
+  background: linear-gradient(135deg, var(--sage-faint), var(--gold-pale));
+  border: 1.5px dashed var(--sage-light);
+  border-radius: var(--radius);
+  padding: 28px;
+  text-align: center;
+}
+.more-years .my-icon { font-size: 28px; margin-bottom: 10px; display: block; }
+.more-years h3 { font-family: 'DM Serif Display', serif; font-size: 18px; color: var(--sage); margin-bottom: 6px; font-weight: 400; }
+.more-years p { font-size: 14px; color: var(--muted); font-weight: 300; max-width: 520px; margin: 0 auto; }
+
+/* RESPONSIVE */
+@media (max-width: 620px) {
+  .hero-inner { padding: 44px 16px 36px; }
+  .info-grid { grid-template-columns: 1fr; }
+  .dua-grid { grid-template-columns: 1fr; }
+  .resource-grid { grid-template-columns: 1fr; }
+  .qa-q, .qa-a { padding: 14px 16px; }
+  main { padding: 0 14px 60px; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-top-band"></div>
+  <div class="hero-inner">
+    <div class="hero-badge">🕋 Hajj 2026 · 1447 AH</div>
+    <span class="arabic-hero">دليل الحج — رحلة العمر</span>
+    <h1>The Complete <em>Hajj Guide</em></h1>
+    <p class="hero-sub">AlHuda Institute Bangalore &nbsp;·&nbsp; Multi-Year Q&amp;A Reference</p>
+    <div class="hero-rule"></div>
+    <p class="hero-desc">Questions, scholarly answers and resources compiled from Hajj Workshops across multiple years — organised by topic, for every pilgrim preparing for the journey of a lifetime.</p>
+  </div>
+</header>
+
+<div class="nav-wrap">
+  <nav class="nav-inner">
+    <a href="#overview">🌙 Overview</a>
+    <a href="#ihram">🤍 Iḥrām</a>
+    <a href="#rituals">🔁 Rituals</a>
+    <a href="#prayer">🕌 Prayer</a>
+    <a href="#health">💧 Health</a>
+    <a href="#madinah">🌿 Madīnah</a>
+    <a href="#duas">🤲 Duʿāʾ</a>
+    <a href="#resources">📚 Resources</a>
+  </nav>
+</div>
+
+<main>
+
+  <!-- OVERVIEW -->
+  <div id="overview" class="sec-head reveal">
+    <div class="sec-icon">🌙</div>
+    <h2>What is Hajj?</h2>
+  </div>
+
+  <div class="info-grid reveal">
+    <div class="info-card">
+      <div class="info-card-icon">🕋</div>
+      <h3>The Fifth Pillar</h3>
+      <p>Hajj is obligatory upon every adult Muslim who is physically and financially able, performed once in a lifetime during the sacred days of Dhul Ḥijjah.</p>
+    </div>
+    <div class="info-card">
+      <div class="info-card-icon">📅</div>
+      <h3>The Five Days</h3>
+      <p>8th (Tarwiyah, Minā) → 9th (ʿArafah, the pinnacle) → 10th (Muzdalifah, Minā, main rites) → 11th–12th (Ayyām al-Tashrīq) → Farewell Tawāf.</p>
+    </div>
+    <div class="info-card">
+      <div class="info-card-icon">🤍</div>
+      <h3>The State of Iḥrām</h3>
+      <p>A sacred state entered at the Mīqāt with two white unstitched sheets (men) or modest clothing (women), the intention, and the Talbiyah. All restrictions apply until exit.</p>
+    </div>
+    <div class="info-card">
+      <div class="info-card-icon">🔁</div>
+      <h3>Tawāf &amp; Saʿī</h3>
+      <p>Tawāf: seven counter-clockwise circuits of the Kaʿbah. Saʿī: seven walks between Ṣafā and Marwah, commemorating Hājar's search for water for Ismāʿīl.</p>
+    </div>
+    <div class="info-card">
+      <div class="info-card-icon">🌅</div>
+      <h3>Day of ʿArafah</h3>
+      <p>The greatest day of Hajj. Standing on the plain of ʿArafah from Ẓuhr until sunset in duʿāʾ and dhikr. The Prophet ﷺ declared: <em>"Hajj is ʿArafah."</em></p>
+    </div>
+    <div class="info-card">
+      <div class="info-card-icon">💎</div>
+      <h3>Ḥajj Mabrūr</h3>
+      <p>An accepted Hajj — performed with sincerity, with no sin committed during it. The Prophet ﷺ said its reward is nothing less than Jannah (Paradise).</p>
+    </div>
+  </div>
+
+  <!-- IHRAM -->
+  <div id="ihram" class="sec-head reveal">
+    <div class="sec-icon">🤍</div>
+    <h2>Iḥrām — Rules &amp; Restrictions</h2>
+    <span class="sec-count">8 Q&amp;As</span>
+  </div>
+
+  <div class="qa-list">
+    <div class="qa-card reveal">
+      <div class="qa-q"><span class="q-pill">Q</span>
+        <div class="qa-q-body">
+          <p>Is perfume permitted before wearing Iḥrām? Can scented soap be used for Ghusl beforehand?</p>
+          <div class="qa-tags"><span class="tag tag-ihram">Iḥrām</span><span class="tag tag-year">Workshop 2023</span></div>
+        </div>
+      </div>
+      <div class="qa-a"><span class="a-pill">A</span>
+        <div class="qa-a-body">
+          <p>Before putting on Iḥrām the body may be scented — perfume on the body (but <em>not</em> on the Iḥrām sheets) is permitted for men. Scented soap and oil may be used <em>before</em> donning the Iḥrām. Once in the state of Iḥrām, all fragrances are prohibited.</p>
+          <div class="qa-source">Ustādhah Sajida Rafique — AlHuda Hajj Workshop 2023</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="qa-card reveal">
+      <div class="qa-q"><span class="q-pill">Q</span>
+        <div class="qa-q-body">
+          <p>Can alcohol-based hand sanitizers be used in the state of Iḥrām?</p>
+          <div class="qa-tags"><span class="tag tag-ihram">Iḥrām</span><span class="tag tag-year">Workshop 2023</span></div>
+        </div>
+      </div>
+      <div class="qa-a"><span class="a-pill">A</span>
+        <div class="qa-a-body">
+          <p>There is nothing wrong with using hand sanitizers. The intent is sterilisation — an important medical necessity to prevent the spread of disease. It is not permissible to forsake this when the substance itself is not intrinsically prohibited.</p>
+          <div class="qa-source">Scholarly ruling — AlHuda Hajj Workshop 2023</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="qa-card reveal">
+      <div class="qa-q"><span class="q-pill">Q</span>
+        <div class="qa-q-body">
+          <p>Can scented deodorant or antiperspirant be worn in Iḥrām?</p>
+          <div class="qa-tags"><span class="tag tag-ihram">Iḥrām</span><span class="tag tag-year">Workshop 2023</span></div>
+        </div>
+      </div>
+      <div class="qa-a"><span class="a-pill">A</span>
+        <div class="qa-a-body">
+          <p>Scented antiperspirant is among the perfumes forbidden to a pilgrim in Iḥrām. However, if used out of forgetfulness or ignorance, no kaffārah is required.</p>
+          <div class="qa-source">Ustādhah Sajida Rafique — AlHuda Hajj Workshop 2023</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="qa-card reveal">
+      <div class="qa-q"><span class="q-pill">Q</span>
+        <div class="qa-q-body">
+          <p>Must the same Iḥrām garments be worn for the entire 5 days without changing?</p>
+          <div class="qa-tags"><span class="tag tag-ihram">Iḥrām</span><span class="tag tag-year">Workshop 2023</span></div>
+        </div>
+      </div>
+      <div class="qa-a"><span class="a-pill">A</span>
+        <div class="qa-a-body">
+          <p>This is a common misconception. The pilgrim is permitted to shower and change their Iḥrām garments — even at Minā — especially if soiled. What matters is remaining in the <em>state</em> of Iḥrām (all prohibitions remain in force). Changing from one Iḥrām cloth to another is perfectly permissible.</p>
+          <div class="qa-source">Ustādhāt Sajida Rafique &amp; Amreen — AlHuda Hajj Workshop 2023</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="qa-card reveal">
+      <div class="qa-q"><span class="q-pill">Q</span>
+        <div class="qa-q-body">
+          <p>Is the niqāb (stitched face cover) permitted for women during Hajj?</p>
+          <div class="qa-tags"><span class="tag tag-ihram">Iḥrām</span><span class="tag tag-year">Workshop 2023</span></div>
+        </div>
+      </div>
+      <div class="qa-a"><span class="a-pill">A</span>
+        <div class="qa-a-body">
+          <p>A stitched niqāb is not permitted in Iḥrām for women. However, a woman who habitually covers her face may use an unstitched cloth (e.g., pure lawn fabric) placed over her head so it drapes down to cover the face. If it touches the face, there is no harm. No hat is needed.</p>
+          <div class="qa-source">Ustādhah Sajida Rafique — AlHuda Hajj Workshop 2023</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="qa-card reveal">
+      <div class="qa-q"><span class="q-pill">Q</span>
+        <div class="qa-q-body">
+          <p>Is wearing a medical face mask permitted in the state of Iḥrām?</p>
+          <div class="qa-tags"><span class="tag tag-ihram">Iḥrām</span><span class="tag tag-year">Workshop 2023</span></div>
+        </div>
+      </div>
+      <div class="qa-a"><span class="a-pill">A</span>
+        <div class="qa-a-body">
+          <p>Shaykh Ibn ʿUthaymīn (raḥimahullāh): <em>"In cases of necessity, there is nothing wrong with the pilgrim wearing a mask — for an allergy, thick smoke, or a harmful smell."</em> If worn with genuine medical need it is permitted. Without necessity, kaffārah applies:</p>
+          <ul>
+            <li><strong>Under 12 hrs:</strong> Give ṣadaqat al-fiṭr to one poor person, or fast one day.</li>
+            <li><strong>Over 12 hrs:</strong> Slaughter one goat/sheep in the Ḥaram, or give ṣadaqat al-fiṭr to six poor persons, or fast three days.</li>
+          </ul>
+          <div class="qa-source">Shaykh Ibn ʿUthaymīn; AlHuda Hajj Workshop 2023 — 21 May 2023</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="qa-card reveal">
+      <div class="qa-q"><span class="q-pill">Q</span>
+        <div class="qa-q-body">
+          <p>Is intimacy permitted after ʿUmrah is complete but before Iḥrām for Ḥajj is entered (Tamattuʿ)?</p>
+          <div class="qa-tags"><span class="tag tag-ihram">Iḥrām</span><span class="tag tag-year">Workshop 2023</span></div>
+        </div>
+      </div>
+      <div class="qa-a"><span class="a-pill">A</span>
+        <div class="qa-a-body">
+          <p>Intimacy is ḥarām once one has entered Iḥrām. However, in Tamattuʿ Hajj, once ʿUmrah is complete and the pilgrim has exited Iḥrām, intimacy during the interval before entering Iḥrām for Ḥajj is permissible — there is no blame on either spouse.</p>
+          <div class="qa-source">Ustādhah Sajida Rafique — AlHuda Hajj Workshop 2023</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="qa-card reveal">
+      <div class="qa-q"><span class="q-pill">Q</span>
+        <div class="qa-q-body">
+          <p>What is the fidyah (expiation) for hair that falls accidentally during Iḥrām?</p>
+          <div class="qa-tags"><span class="tag tag-ihram">Iḥrām</span><span class="tag tag-year">Workshop 2023</span></div>
+        </div>
+      </div>
+      <div class="qa-a"><span class="a-pill">A</span>
+        <div class="qa-a-body">
+          <p>For accidentally fallen hair (as opposed to intentional cutting), scholars suggest giving 5–10 Saudi Riyals as ṣadaqah (charity).</p>
+          <div class="qa-source">Ustādhah Sajida Rafique — AlHuda Hajj Workshop 2023</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RITUALS -->
+  <div id="rituals" class="sec-head reveal">
+    <div class="sec-icon">🔁</div>
+    <h2>Rituals of Hajj</h2>
+    <span class="sec-count">4 Q&amp;As</span>
+  </div>
+
+  <div class="qa-list">
+    <div class="qa-card reveal">
+      <div class="qa-q"><span class="q-pill">Q</span>
+        <div class="qa-q-body">
+          <p>Are there specific duʿāʾ prescribed for each of the 7 rounds of Tawāf or Saʿī?</p>
+          <div class="qa-tags"><span class="tag tag-rituals">Tawāf &amp; Saʿī</span><span class="tag tag-year">Workshop 2023</span></div>
+        </div>
+      </div>
+      <div class="qa-a"><span class="a-pill">A</span>
+        <div class="qa-a-body">
+          <p>There are <em>no specific duʿāʾ</em> prescribed for each individual round of Tawāf or Saʿī. The pilgrim should be continuously engaged in praise, glorification, and gratitude to Allāh — duʿāʾ from the Qurʾān and Sunnah, personal supplications, tasbīḥāt, istighfār, and praying for oneself and the ummah throughout.</p>
+          <div class="qa-source">Ustādhah Sajida Rafique — AlHuda Hajj Workshop 2023</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="qa-card reveal">
+      <div class="qa-q"><span class="q-pill">Q</span>
+        <div class="qa-q-body">
+          <p>Can the Muṣḥaf and slippers be carried in the same bag during Hajj?</p>
+          <div class="qa-tags"><span class="tag tag-rituals">Practical</span><span class="tag tag-year">Workshop 2023</span></div>
+        </div>
+      </div>
+      <div class="qa-a"><span class="a-pill">A</span>
+        <div class="qa-a-body">
+          <p>Keep them in two separate bags on opposite shoulders or at different levels (adjust strap lengths — shorten the Muṣḥaf bag's strap, lengthen the slipper bag's). This maintains proper adab (respect) for the Book of Allāh.</p>
+          <div class="qa-source">Ustādhah Sajida Rafique — AlHuda Hajj Workshop 2023</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="qa-card reveal">
+      <div class="qa-q"><span class="q-pill">Q</span>
+        <div class="qa-q-body">
+          <p>Can fans, umbrellas, or walking sticks be carried during Tawāf or other rites?</p>
+          <div class="qa-tags"><span class="tag tag-rituals">Practical</span><span class="tag tag-year">Workshop 2023</span></div>
+        </div>
+      </div>
+      <div class="qa-a"><span class="a-pill">A</span>
+        <div class="qa-a-body">
+          <p>Yes. A pilgrim may carry a fan, umbrella, or walking stick during Tawāf and all other rites. A water-spray fan is especially recommended to cool yourself and those around you during the intense heat of Tawāf.</p>
+          <div class="qa-source">Ustādhah Sajida Rafique — AlHuda Hajj Workshop 2023</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="qa-card reveal">
+      <div class="qa-q"><span class="q-pill">Q</span>
+        <div class="qa-q-body">
+          <p>What is the method of performing Ṣalāh al-Janāzah (funeral prayer)?</p>
+          <div class="qa-tags"><span class="tag tag-rituals">Janāzah</span><span class="tag tag-year">Workshop 2023</span></div>
+        </div>
+      </div>
+      <div class="qa-a"><span class="a-pill">A</span>
+        <div class="qa-a-body">
+          <p>Ṣalāh al-Janāzah has no iqāmah, rukūʿ, or sujūd. The method:</p>
+          <ol>
+            <li><strong>1st Takbīr:</strong> Seek refuge from Shayṭān, say Bismillāh, recite Sūrah al-Fātiḥah.</li>
+            <li><strong>2nd Takbīr:</strong> Send blessings upon the Prophet ﷺ (Ibrāhīmī ṣalawāt).</li>
+            <li><strong>3rd Takbīr:</strong> Make duʿāʾ for the deceased.</li>
+            <li><strong>4th Takbīr:</strong> Pause briefly, then one taslīm to the right — <em>"Assalāmu ʿalaykum wa raḥmatullāh."</em></li>
+          </ol>
+          <div class="qa-source">Ustādhah Sajida Rafique — AlHuda Hajj Workshop 2023</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRAYER -->
+  <div id="prayer" class="sec-head reveal">
+    <div class="sec-icon">🕌</div>
+    <h2>Prayer During Hajj</h2>
+    <span class="sec-count">3 Q&amp;As</span>
+  </div>
+
+  <div class="qa-list">
+    <div class="qa-card reveal">
+      <div class="qa-q"><span class="q-pill">Q</span>
+        <div class="qa-q-body">
+          <p>What is the time for combining Ẓuhr and ʿAṣr at ʿArafah on the 9th of Dhul Ḥijjah?</p>
+          <div class="qa-tags"><span class="tag tag-prayer">Prayer</span><span class="tag tag-year">Workshop 2023</span></div>
+        </div>
+      </div>
+      <div class="qa-a"><span class="a-pill">A</span>
+        <div class="qa-a-body">
+          <p>On the 9th of Dhul Ḥijjah at ʿArafah, Ẓuhr and ʿAṣr are combined and shortened at <em>Ẓuhr time</em>. That same night at Muzdalifah, Maghrib and ʿIshāʾ are combined and shortened at ʿIshāʾ time. Note: Maghrib and Fajr cannot be shortened (i.e., they are prayed with their full number of rakʿāt).</p>
+          <div class="qa-source">Ustādhah Tahiya — AlHuda Hajj Workshop 2023</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="qa-card reveal">
+      <div class="qa-q"><span class="q-pill">Q</span>
+        <div class="qa-q-body">
+          <p>At Minā, are prayers shortened, combined, or both?</p>
+          <div class="qa-tags"><span class="tag tag-prayer">Prayer</span><span class="tag tag-year">Workshop 2023</span></div>
+        </div>
+      </div>
+      <div class="qa-a"><span class="a-pill">A</span>
+        <div class="qa-a-body">
+          <p>The Sunnah at Minā is to offer each prayer <em>on time</em> and <em>shortened (qaṣr)</em>, but <em>not combined</em> with another prayer — following the practice of the Prophet ﷺ who led prayers at Minā shortened but at their proper times. Qaṣr also applies at ʿArafah and Muzdalifah.</p>
+          <div class="qa-source">Ustādhah Sajida Rafique — AlHuda Hajj Workshop 2023</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="qa-card reveal">
+      <div class="qa-q"><span class="q-pill">Q</span>
+        <div class="qa-q-body">
+          <p>Is prayer shortened when staying in Makkah or Madīnah at the hotel?</p>
+          <div class="qa-tags"><span class="tag tag-prayer">Prayer</span><span class="tag tag-year">Workshop 2023</span></div>
+        </div>
+      </div>
+      <div class="qa-a"><span class="a-pill">A</span>
+        <div class="qa-a-body">
+          <p>No. Prayer is not shortened when praying in Makkah or Madīnah — the full number of rakʿāt is prayed with the congregation. Qaṣr applies specifically at the ritual sites: ʿArafah, Minā, and Muzdalifah.</p>
+          <div class="qa-source">Ustādhah Sajida Rafique — AlHuda Hajj Workshop 2023</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEALTH -->
+  <div id="health" class="sec-head reveal">
+    <div class="sec-icon">💧</div>
+    <h2>Health, Hygiene &amp; Special Conditions</h2>
+    <span class="sec-count">3 Q&amp;As</span>
+  </div>
+
+  <div class="qa-list">
+    <div class="qa-card reveal">
+      <div class="qa-q"><span class="q-pill">Q</span>
+        <div class="qa-q-body">
+          <p>Can sunscreen or moisturiser (e.g., Vaseline) be used in Iḥrām?</p>
+          <div class="qa-tags"><span class="tag tag-health">Hygiene</span><span class="tag tag-year">Workshop 2023</span></div>
+        </div>
+      </div>
+      <div class="qa-a"><span class="a-pill">A</span>
+        <div class="qa-a-body">
+          <p>Yes — <em>unscented</em> sunscreen and moisturisers (such as plain Vaseline) are permitted, especially out of necessity for sun sensitivity. Unscented olive oil soap is also acceptable. All personal care items used during Hajj must be fragrance-free. These are widely available in Madīnah before proceeding to Makkah.</p>
+          <div class="qa-source">Ustādhah Sajida Rafique — AlHuda Hajj Workshop 2023</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="qa-card reveal">
+      <div class="qa-q"><span class="q-pill">Q</span>
+        <div class="qa-q-body">
+          <p>Can we wash hair or use dry shampoo during the 5 days in Minā while in Iḥrām?</p>
+          <div class="qa-tags"><span class="tag tag-health">Hygiene</span><span class="tag tag-year">Workshop 2023</span></div>
+        </div>
+      </div>
+      <div class="qa-a"><span class="a-pill">A</span>
+        <div class="qa-a-body">
+          <p>Bathing and washing hair are absolutely permissible in Iḥrām, as long as all products are <em>fragrance-free</em> — including dry shampoo. Unscented soaps are readily available throughout the holy sites.</p>
+          <div class="qa-source">Ustādhah Sajida Rafique — AlHuda Hajj Workshop 2023</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="qa-card reveal">
+      <div class="qa-q"><span class="q-pill">Q</span>
+        <div class="qa-q-body">
+          <p>For those with urinary incontinence — can Tawāf continue if urine leaks, and how should prayer be handled?</p>
+          <div class="qa-tags"><span class="tag tag-health">Medical</span><span class="tag tag-year">Workshop 2023</span></div>
+        </div>
+      </div>
+      <div class="qa-a"><span class="a-pill">A</span>
+        <div class="qa-a-body">
+          <p>This is a recognised medical condition in Islamic law. The guidance is:</p>
+          <ul>
+            <li><strong>Tawāf:</strong> Perform fresh wuḍūʾ before beginning. Use panty liners or diapers. Leakage during Tawāf does not invalidate it.</li>
+            <li><strong>Ṣalāh:</strong> Before each prayer time, change soiled clothing and perform fresh wuḍūʾ. Whatever passes during the prayer itself does not matter.</li>
+            <li><strong>If toilets are far:</strong> One is excused when changing is genuinely difficult and time-consuming — Islamic law grants leniency in hardship.</li>
+          </ul>
+          <div class="qa-source">Ustādhah Sajida Rafique — AlHuda Hajj Workshop 2023</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MADINAH -->
+  <div id="madinah" class="sec-head reveal">
+    <div class="sec-icon">🌿</div>
+    <h2>Visiting Madīnah al-Munawwarah</h2>
+    <span class="sec-count">2 Q&amp;As</span>
+  </div>
+
+  <div class="qa-list">
+    <div class="qa-card reveal">
+      <div class="qa-q"><span class="q-pill">Q</span>
+        <div class="qa-q-body">
+          <p>What is the reward for praying at Masjid Qubāʾ?</p>
+          <div class="qa-tags"><span class="tag tag-madinah">Madīnah</span><span class="tag tag-year">Workshop 2023</span></div>
+        </div>
+      </div>
+      <div class="qa-a"><span class="a-pill">A</span>
+        <div class="qa-a-body">
+          <p>The Prophet ﷺ said: <em>"Whoever purifies himself in his house, then comes to Masjid Qubāʾ and offers a prayer there, will have a reward like that of ʿUmrah."</em> It is a greatly recommended visit for every pilgrim passing through Madīnah.</p>
+          <div class="qa-source">Ḥadīth in the Sunnah; AlHuda Hajj Workshop 2023</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="qa-card reveal">
+      <div class="qa-q"><span class="q-pill">Q</span>
+        <div class="qa-q-body">
+          <p>What is al-Rawḍah al-Sharīfah and what is its significance?</p>
+          <div class="qa-tags"><span class="tag tag-madinah">Madīnah</span><span class="tag tag-year">Workshop 2023</span></div>
+        </div>
+      </div>
+      <div class="qa-a"><span class="a-pill">A</span>
+        <div class="qa-a-body">
+          <p>Al-Rawḍah al-Sharīfah (The Exalted Garden) is the area between the tomb of the Prophet ﷺ and his minbar in Masjid al-Nabawī. The Prophet ﷺ said: <em>"Between my house and my pulpit is one of the gardens of Paradise."</em> Prayer in al-Masjid al-Nabawī equals 1,000 prayers anywhere else, except al-Masjid al-Ḥarām.</p>
+          <div class="qa-source">Ṣaḥīḥ al-Bukhārī &amp; Muslim; AlHuda Hajj Workshop 2023</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DUA -->
+  <div id="duas" class="sec-head reveal">
+    <div class="sec-icon">🤲</div>
+    <h2>Duʿāʾ &amp; Adhkār</h2>
+  </div>
+
+  <div class="dua-intro reveal">
+    The Day of ʿArafah (9th Dhul Ḥijjah) is the greatest day for duʿāʾ. The Prophet ﷺ said: <em>"The best duʿāʾ is duʿāʾ on the day of ʿArafah."</em> The following are recommended categories of supplication to focus on during this blessed day.
+  </div>
+
+  <div class="dua-grid reveal">
+    <div class="dua-item"><span class="dua-num">1</span><p>Good Destiny &amp; Qadr</p></div>
+    <div class="dua-item"><span class="dua-num">2</span><p>Taqwā (God-consciousness)</p></div>
+    <div class="dua-item"><span class="dua-num">3</span><p>Love of Allāh</p></div>
+    <div class="dua-item"><span class="dua-num">4</span><p>Pleasure of Allāh &amp; tawfīq to do good</p></div>
+    <div class="dua-item"><span class="dua-num">5</span><p>Companionship of the Holy Qurʾān</p></div>
+    <div class="dua-item"><span class="dua-num">6</span><p>Abundance in Rizq (Sustenance)</p></div>
+    <div class="dua-item"><span class="dua-num">7</span><p>Goodness in Dīn, Dunyā &amp; Ākhirah</p></div>
+    <div class="dua-item"><span class="dua-num">8</span><p>Righteous Companions</p></div>
+    <div class="dua-item"><span class="dua-num">9</span><p>Safety from trials; ṣabr &amp; shukr if afflicted</p></div>
+    <div class="dua-item"><span class="dua-num">10</span><p>Forgiveness of sins &amp; safety from Hellfire</p></div>
+  </div>
+
+  <div class="qa-list reveal">
+    <div class="qa-card">
+      <div class="qa-q"><span class="q-pill">Q</span>
+        <div class="qa-q-body">
+          <p>What duʿāʾ and adhkār should be recited during Tawāf, Saʿī, and all other Hajj rituals?</p>
+          <div class="qa-tags"><span class="tag tag-dua">Duʿāʾ</span><span class="tag tag-year">Workshop 2023</span></div>
+        </div>
+      </div>
+      <div class="qa-a"><span class="a-pill">A</span>
+        <div class="qa-a-body">
+          <p>Variety in dhikr and duʿāʾ is encouraged across all rituals. Use a range of tasbīḥāt (SubḥānAllāh, Alḥamdulillāh, Allāhu Akbar), istighfār, duʿāʾ from the Qurʾān and Sunnah, and sincere personal supplications. There is no single fixed adhkār for any ritual beyond what the Sunnah specifies (e.g., the Talbiyah). The AIWF eCards and AlHuda Duʿāʾ app contain authentic supplications for every occasion.</p>
+          <div class="qa-source">Ustādhah Sajida Rafique — AlHuda Hajj Workshop 2023 · Resources: AIWF eCards (Supplications for Seeking Forgiveness); AlHuda Qurʾānic &amp; Masnoon Duʿāʾ App.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- More years placeholder -->
+  <div class="more-years reveal">
+    <span class="my-icon">📥</span>
+    <h3>More Years Being Added</h3>
+    <p>Q&amp;As from 2024, 2025, and future workshops will be added here as they become available — each tagged by year, sorted into the same topic categories above. Each new year brings new questions and updated rulings.</p>
+  </div>
+
+  <!-- RESOURCES -->
+  <div id="resources" class="sec-head reveal">
+    <div class="sec-icon">📚</div>
+    <h2>References &amp; Resources</h2>
+  </div>
+
+  <div class="resource-grid reveal">
+    <div class="resource-card">
+      <div class="resource-card-icon">📱</div>
+      <div>
+        <div class="r-label">Qurʾānic &amp; Masnoon Duʿāʾ App</div>
+        <div class="r-desc">Official AlHuda Bangalore app (Google Play) — recommended for all pilgrims. Authentic supplications for every occasion of Hajj.</div>
+      </div>
+    </div>
+    <div class="resource-card">
+      <div class="resource-card-icon">📄</div>
+      <div>
+        <div class="r-label">AIWF eCards — Supplications for Forgiveness</div>
+        <div class="r-desc">PDF shared during the 2023 workshop. Beautiful collection of istighfār duʿāʾ from the Qurʾān and Sunnah.</div>
+      </div>
+    </div>
+    <div class="resource-card">
+      <div class="resource-card-icon">📄</div>
+      <div>
+        <div class="r-label">AIWF eCards — Alḥamdulillāh (4 pages)</div>
+        <div class="r-desc">Gratitude and praise supplications for use throughout Hajj and daily life.</div>
+      </div>
+    </div>
+    <div class="resource-card">
+      <div class="resource-card-icon">📄</div>
+      <div>
+        <div class="r-label">AIWF eCards — Supplications for the Deceased</div>
+        <div class="r-desc">6-page PDF for visiting graves and making duʿāʾ — particularly relevant at Jannatul Baqīʿ in Madīnah.</div>
+      </div>
+    </div>
+    <div class="resource-card">
+      <div class="resource-card-icon">🎓</div>
+      <div>
+        <div class="r-label">Shaykh Ibn ʿUthaymīn (raḥimahullāh)</div>
+        <div class="r-desc">Classical scholar cited for the ruling on wearing a face mask during Iḥrām. His Hajj works are among the most comprehensive.</div>
+      </div>
+    </div>
+    <div class="resource-card">
+      <div class="resource-card-icon">📖</div>
+      <div>
+        <div class="r-label">Ṣaḥīḥ al-Bukhārī &amp; Ṣaḥīḥ Muslim</div>
+        <div class="r-desc">Primary ḥadīth references for the virtues of the three masājid, the Rawḍah, and the Prophet's ﷺ practice during Hajj.</div>
+      </div>
+    </div>
+    <div class="resource-card">
+      <div class="resource-card-icon">🏫</div>
+      <div>
+        <div class="r-label">AlHuda Institute Bangalore (2023)</div>
+        <div class="r-desc">Conducted by Ustādhāt Sajida Rafique, Tahiya, and Amreen. Session recording shared as Amānah with registered participants.</div>
+      </div>
+    </div>
+    <div class="resource-card">
+      <div class="resource-card-icon">🌐</div>
+      <div>
+        <div class="r-label">IslamQA.info</div>
+        <div class="r-desc">Online resource for verified scholarly rulings on Hajj matters. Referenced for multiple answers in the 2023 workshop.</div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <span class="footer-arabic">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</span>
+  <p><strong>Hajj Workshop Reference Guide</strong> — AlHuda Institute Bangalore</p>
+  <p>Multi-year Q&amp;A collection &nbsp;·&nbsp; For personal reference only &nbsp;·&nbsp; Not for redistribution</p>
+  <p style="margin-top:10px; font-size:12px; opacity:0.7;">May Allāh grant all pilgrims a Ḥajj Mabrūr and accept from all of us. آمين يا رب العالمين</p>
+</footer>
+
+<script>
+// Scroll reveal
+const revealEls = document.querySelectorAll('.reveal');
+const io = new IntersectionObserver((entries) => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      setTimeout(() => e.target.classList.add('visible'), i * 35);
+      io.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.07 });
+revealEls.forEach(el => io.observe(el));
+
+// Active nav highlight
+const sections = document.querySelectorAll('main [id]');
+const navLinks = document.querySelectorAll('.nav-inner a');
+const navObs = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      navLinks.forEach(a => a.classList.remove('active'));
+      const active = document.querySelector(`.nav-inner a[href="#${e.target.id}"]`);
+      if (active) {
+        active.classList.add('active');
+        active.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+      }
+    }
+  });
+}, { rootMargin: '-25% 0px -65% 0px' });
+sections.forEach(s => navObs.observe(s));
+</script>
+</body>
+</html>
